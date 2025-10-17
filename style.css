@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #3a003c, #1a001f, #0b0010);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #f4eaff;
+}
+
+.game-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.game-card {
+  width: 90%;
+  max-width: 400px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 35px 30px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+}
+
+h1 {
+  color: #d77cff;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #cbb2ff;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.display-box {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 18px;
+  font-size: 16px;
+  margin-bottom: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #e8d7ff;
+  min-height: 40px;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  text-align: center;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input[type="number"]:focus {
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 10px #d77cff;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.3s;
+}
+
+.submit-btn {
+  background: linear-gradient(90deg, #c471f5, #fa71cd);
+  color: #fff;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(90deg, #d88aff, #ff89e9);
+}
+
+.reset-btn {
+  background: rgba(255, 255, 255, 0.1);
+  color: #f4eaff;
+  display: none;
+}
+
+.reset-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.reset-btn.show {
+  display: block;
+}
+
+.attempts {
+  margin-top: 15px;
+  color: #d1b3ff;
+  display: none;
+}
+
+.attempts.show {
+  display: block;
+}
+
+.stats {
+  display: none;
+  margin-top: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 15px;
+  font-size: 15px;
+  color: #f6eaff;
+}
+
+.stats.show {
+  display: block;
+}
+
+.message.correct {
+  color: #9cffb9;
+  font-weight: 600;
+}
+
+.message.too-low {
+  color: #6aa6ff;
+}
+
+.message.too-high {
+  color: #ff9393;
+}
